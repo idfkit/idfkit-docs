@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The pinned idfkit dependency is raised from 1.3.0 to 1.4.1.
+
 ## [0.2.2] - 2026-12-09
 
 ### Changed
