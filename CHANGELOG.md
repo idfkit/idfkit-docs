@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-23
+
+### Changed
+
+- The pinned idfkit dependency is raised from 1.3.0 to 1.4.1.
+
 ## [0.2.2] - 2026-12-09
 
 ### Changed
@@ -86,7 +92,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Equation labels, Pandoc reference attributes and image caption artifacts in converted pages (#2).
 - Running the conversion on Python 3.10 (#6).
 
-[unreleased]: https://github.com/idfkit/idfkit-docs/compare/v0.2.2...HEAD
+[unreleased]: https://github.com/idfkit/idfkit-docs/compare/v0.2.3...HEAD
+[0.2.3]: https://github.com/idfkit/idfkit-docs/compare/v0.2.2...v0.2.3
 [0.2.2]: https://github.com/idfkit/idfkit-docs/compare/v0.2.1...v0.2.2
 [0.2.1]: https://github.com/idfkit/idfkit-docs/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/idfkit/idfkit-docs/compare/v0.1.0...v0.2.0
